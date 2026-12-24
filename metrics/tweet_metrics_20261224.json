@@ -1,9 +1,9 @@
 {
   "date": "20261224",
   "generation": {
-    "started_at": "2026-12-24T13:19:55.170818",
-    "completed_at": "2026-12-24T13:29:07.390046",
-    "duration_seconds": 552.219228,
+    "started_at": "2026-12-24T15:20:17.666750",
+    "completed_at": "2026-12-24T15:29:29.240301",
+    "duration_seconds": 551.573551,
     "initial_pool_size": 12,
     "unique_tweets_generated": 0,
     "duplicates_filtered": 36,
